@@ -1,4 +1,3 @@
-# ML-FINAL-PROJECT-TEAM-18
 # GCN-Transformer Hybrid for Multi-Disease Diagnosis from Simulated EHR Data
 
 A deep learning system that combines **Graph Convolutional Networks (GCN)** and a **Time-Aware Transformer** to classify 141 diseases from simulated Electronic Health Record (EHR) data derived from binary symptom profiles.
